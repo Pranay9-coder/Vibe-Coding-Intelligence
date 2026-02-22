@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next/cache/
 /out/
 
 # production
@@ -29,12 +30,18 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+.eslintcache
+.stylelintcache
 
 # env files (can opt-in for committing if needed)
 .env*
 
 # vercel
 .vercel
+
+# build tools
+.turbo
+.cache
 
 # typescript
 *.tsbuildinfo
