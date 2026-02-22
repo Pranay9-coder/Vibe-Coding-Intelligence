@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "name": "Anthropic",
+    "sector": "AI/ML",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "website": "https://www.anthropic.com",
+    "description": "AI safety and research company building reliable, interpretable, and steerable AI systems",
+    "founded": 2021,
+    "teamSize": "100-250",
+    "fundingRaised": "$7.3B"
+  },
+  {
+    "id": "2",
+    "name": "Databricks",
+    "sector": "Analytics",
+    "stage": "Series I",
+    "location": "San Francisco, CA",
+    "website": "https://www.databricks.com",
+    "description": "Unified analytics platform for data engineering, data science, and machine learning",
+    "founded": 2013,
+    "teamSize": "5000+",
+    "fundingRaised": "$3.5B"
+  },
+  {
+    "id": "3",
+    "name": "Wiz",
+    "sector": "Cybersecurity",
+    "stage": "Series E",
+    "location": "New York, NY",
+    "website": "https://www.wiz.io",
+    "description": "Cloud security platform that helps organizations identify and remove critical risks",
+    "founded": 2020,
+    "teamSize": "1000-2000",
+    "fundingRaised": "$1.9B"
+  },
+  {
+    "id": "4",
+    "name": "Lyra Health",
+    "sector": "HealthTech",
+    "stage": "Series F",
+    "location": "Burlingame, CA",
+    "website": "https://www.lyrahealth.com",
+    "description": "Mental health benefits platform providing access to therapy, coaching, and medication management",
+    "founded": 2015,
+    "teamSize": "500-1000",
+    "fundingRaised": "$910M"
+  },
+  {
+    "id": "5",
+    "name": "Stripe",
+    "sector": "FinTech",
+    "stage": "Late Stage",
+    "location": "San Francisco, CA",
+    "website": "https://stripe.com",
+    "description": "Online payment processing platform for internet businesses and e-commerce",
+    "founded": 2010,
+    "teamSize": "7000+",
+    "fundingRaised": "$2.2B"
+  },
+  {
+    "id": "6",
+    "name": "Watershed",
+    "sector": "ClimateOps",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "website": "https://watershed.com",
+    "description": "Enterprise climate platform helping companies measure, reduce, and report carbon emissions",
+    "founded": 2019,
+    "teamSize": "250-500",
+    "fundingRaised": "$195M"
+  },
+  {
+    "id": "7",
+    "name": "Standard Cognition",
+    "sector": "Retail Tech",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "website": "https://standard.ai",
+    "description": "Autonomous checkout technology using computer vision for retail stores",
+    "founded": 2017,
+    "teamSize": "100-200",
+    "fundingRaised": "$236M"
+  },
+  {
+    "id": "8",
+    "name": "Flexport",
+    "sector": "Logistics",
+    "stage": "Series E",
+    "location": "San Francisco, CA",
+    "website": "https://www.flexport.com",
+    "description": "Digital freight forwarder and customs broker modernizing global trade",
+    "founded": 2013,
+    "teamSize": "2000-3000",
+    "fundingRaised": "$2.3B"
+  },
+  {
+    "id": "9",
+    "name": "Vercel",
+    "sector": "DevOps",
+    "stage": "Series D",
+    "location": "San Francisco, CA",
+    "website": "https://vercel.com",
+    "description": "Frontend cloud platform for building, deploying, and scaling web applications",
+    "founded": 2015,
+    "teamSize": "200-400",
+    "fundingRaised": "$313M"
+  },
+  {
+    "id": "10",
+    "name": "Alchemy",
+    "sector": "Blockchain",
+    "stage": "Series C",
+    "location": "San Francisco, CA",
+    "website": "https://www.alchemy.com",
+    "description": "Web3 development platform providing blockchain infrastructure and developer tools",
+    "founded": 2017,
+    "teamSize": "100-250",
+    "fundingRaised": "$550M"
+  }
+]
